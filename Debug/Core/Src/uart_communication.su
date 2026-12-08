@@ -1,0 +1,8 @@
+uart_communication.c:38:6:UARTCommunication_Init	8	static
+uart_communication.c:46:6:UARTCommunication_Process	16	static
+uart_communication.c:76:13:CommunicationFsm_HandleCommand	24	static
+uart_communication.c:111:16:UART_RxQueue_Pop	24	static
+uart_communication.c:125:17:ADC_ReadValue	16	static
+uart_communication.c:150:13:UART_SendLastPacket	16	static
+uart_communication.c:164:6:HAL_UART_RxCpltCallback	24	static
+uart_communication.c:184:6:HAL_UART_ErrorCallback	16	static

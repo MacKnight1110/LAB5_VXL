@@ -1,0 +1,2 @@
+command_parser.c:17:6:CommandParser_Reset	4	static
+command_parser.c:23:13:CommandParser_PushByte	24	static
